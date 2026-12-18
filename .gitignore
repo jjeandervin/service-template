@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/*.pem
+**/*.key
+**/secrets/
+
+# .NET
+**/bin/
+**/obj/
+*.user
+
+# Node
+**/node_modules/
+**/dist/
+**/.angular/
+**/.svelte-kit/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
